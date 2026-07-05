@@ -1,0 +1,26 @@
+.navbar{
+  background:linear-gradient(
+    135deg,
+    #0d6efd,
+    #1e3a8a
+  ) !important;
+}
+
+.navbar-brand{
+  font-size:26px;
+  font-weight:700;
+}
+
+.nav-link{
+  color:white !important;
+  font-weight:500;
+  margin-right:10px;
+}
+
+.nav-link:hover{
+  color:#ffd700 !important;
+}
+
+.navbar .btn-danger{
+  border-radius:30px;
+}

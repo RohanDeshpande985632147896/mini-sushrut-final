@@ -1,0 +1,273 @@
+/* ==========================================================================
+   GLOBAL STYLES & RESET BASELINE
+   ========================================================================== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  background-color: #ffffff;
+  color: #212529;
+}
+
+/* ==========================================================================
+   HOME PAGE (Home.jsx) STYLES
+   ========================================================================== */
+
+/* Hero Section */
+.hero-section {
+  height: 90vh;
+  background: linear-gradient(135deg, #0d6efd, #00c6ff);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+}
+
+.hero-overlay h1 {
+  font-size: 5rem;
+  font-weight: 700;
+}
+
+.hero-overlay h3 {
+  margin-top: 15px;
+  font-size: 2rem;
+}
+
+.hero-overlay p {
+  font-size: 1.2rem;
+  margin-top: 15px;
+  margin-bottom: 25px;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* Stats Section */
+.stats-section {
+  margin-top: -60px;
+  padding-bottom: 40px;
+}
+
+.stat-card {
+  background: white;
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  transition: 0.3s;
+}
+
+.stat-card:hover {
+  transform: translateY(-8px);
+}
+
+.stat-card h2 {
+  color: #0d6efd;
+  font-weight: 700;
+}
+
+/* Common Section Titles */
+.section-title {
+  text-align: center;
+  font-weight: 700;
+  margin-bottom: 40px;
+}
+
+/* Features / Our Services Section */
+.feature-card {
+  background: white;
+  padding: 35px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  transition: 0.3s;
+  height: 100%;
+}
+
+.feature-card:hover {
+  transform: translateY(-10px);
+}
+
+.feature-icon {
+  color: #0d6efd;
+  margin-bottom: 15px;
+}
+
+/* Why Choose Us Section */
+.why-us {
+  background: #f8f9fa;
+  padding: 80px 0;
+}
+
+.why-card {
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+  height: 100%;
+}
+
+.why-card svg {
+  color: #0d6efd;
+  margin-bottom: 15px;
+}
+
+/* Footer Section */
+.footer {
+  background: #0d6efd;
+  color: white;
+  text-align: center;
+  padding: 30px;
+  margin-top: 50px;
+}
+
+/* ==========================================================================
+   BOOK APPOINTMENT PAGE (BookAppointment.jsx) STYLES
+   ========================================================================== */
+
+.slot-card {
+  border-left: 5px solid #198754;
+  transition: 0.3s;
+}
+
+.slot-card:hover {
+  transform: translateY(-5px);
+}
+
+.slot-card h5 {
+  color: #0d6efd;
+}
+
+/* ==========================================================================
+   DOCTOR DASHBOARD PAGE (DoctorDashboard.jsx) STYLES
+   ========================================================================== */
+
+.dashboard-container {
+  padding: 30px;
+}
+
+.dashboard-title {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+
+.dashboard-card {
+  border: none;
+  border-radius: 18px;
+  padding: 25px;
+  color: white;
+  transition: 0.3s;
+  cursor: pointer;
+  overflow: hidden;
+  position: relative;
+}
+
+.dashboard-card:hover {
+  transform: translateY(-8px);
+}
+
+.dashboard-card svg {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+.dashboard-card h5 {
+  font-size: 18px;
+}
+
+.dashboard-card h2 {
+  font-size: 34px;
+  font-weight: bold;
+}
+
+/* Status Specific Dashboard Cards */
+.card-total {
+  background: linear-gradient(135deg, #4f46e5, #7c3aed);
+}
+
+.card-completed {
+  background: linear-gradient(135deg, #16a34a, #22c55e);
+}
+
+.card-upcoming {
+  background: linear-gradient(135deg, #eab308, #facc15);
+  color: black;
+}
+
+.card-cancelled {
+  background: linear-gradient(135deg, #dc2626, #ef4444);
+}
+
+/* Recharts & Table Containers */
+.chart-card {
+  margin-top: 30px;
+  border-radius: 20px;
+  padding: 20px;
+  background: white;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.history-table {
+  margin-top: 30px;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+/* ==========================================================================
+   SEARCH DOCTORS PAGE (SearchDoctor.jsx) STYLES
+   ========================================================================== */
+
+.search-box {
+  background: white;
+  border-radius: 25px;
+  padding: 30px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.doctor-card {
+  border-radius: 20px;
+  transition: 0.3s;
+}
+
+.doctor-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+}
+
+.doctor-card h4 {
+  color: #1e3a8a;
+  font-weight: 700;
+}
+
+/* ==========================================================================
+   DOCTOR DETAILS PAGE (DoctorDetails.jsx) STYLES
+   ========================================================================== */
+
+.doctor-profile {
+  border-radius: 25px;
+  background: white;
+}
+
+.doctor-profile img {
+  border-radius: 50%;
+  border: 5px solid #0d6efd; /* Distinct brand border around profile image */
+  padding: 10px;
+}
+
+.doctor-profile h2 {
+  color: #1e3a8a;
+}
+
+.doctor-profile p {
+  font-size: 17px;
+}

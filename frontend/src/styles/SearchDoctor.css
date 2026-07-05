@@ -1,0 +1,21 @@
+.search-box{
+  background:white;
+  border-radius:25px;
+  padding:30px;
+  box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+.doctor-card{
+  border-radius:20px;
+  transition:.3s;
+}
+
+.doctor-card:hover{
+  transform:translateY(-8px);
+  box-shadow:0 15px 30px rgba(0,0,0,.15);
+}
+
+.doctor-card h4{
+  color:#1e3a8a;
+  font-weight:700;
+}
